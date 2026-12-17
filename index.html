@@ -175,6 +175,14 @@ button.cta-grad:hover,.cta-btn.primary:hover{filter:brightness(1.1)}
 .cta-btn:focus-visible,button.cta-grad:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}
 button.cta-grad:disabled{cursor:wait;filter:grayscale(.4);transform:none}
 </style>
+<style>
+/* Upload fields: wrap text and show clear buttons */
+.reg-sec .grid>*,#tradeDocs>*{min-width:0;max-width:100%}
+@media(max-width:640px){.reg-sec .grid,#tradeDocs{grid-template-columns:minmax(0,1fr)!important}}
+.reg-sec h4,.reg-sec .field-label{white-space:normal;overflow-wrap:anywhere}
+.reg-sec input[type=file]{display:block;width:100%;max-width:100%;border:2px dashed #94a3b8;border-radius:.8rem;background:#fff;font-size:.8rem!important;color:#475569}
+.reg-sec input[type=file]::file-selector-button{display:block;width:100%;min-height:44px;margin:0 0 .4rem;border:0;border-radius:9999px;background:#0369a1;color:#fff;font-weight:700;font-size:.9rem;cursor:pointer}
+</style>
 </head>
 <body class="min-h-screen">
 
